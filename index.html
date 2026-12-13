@@ -10,6 +10,7 @@
 <meta property="og:image" content="img/compartir.jpg">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#1f3a2d">
+<script defer src="https://cloud.umami.is/script.js" data-website-id="e02f054e-b0ab-4916-b255-07e48bb68acc"></script>
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="img/icono.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -419,6 +420,35 @@ $('ov').addEventListener('click', e => { if (e.target === $('ov')) close(); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && $('ov').classList.contains('on')) close(); });
 
 $('towns').innerHTML = Z.map((t, i) => `<span class="${i ? '' : 'home'}">${esc(t)}</span>`).join('');
+// ====== ESTADÍSTICAS (Umami) ======
+const ev = (n, d) => { const go = (k) => { if (window.umami) umami.track(n, d); else if (k < 20) setTimeout(() => go(k + 1), 500); }; go(0); };
+const NOM = {'l-kit':'Menú: kit','l-wa':'Menú: WhatsApp','l-ig':'Instagram','l-ig2':'Instagram','l-tt':'TikTok','l-promo':'Menú: promo','b-kitq':'Kit: dudas por WhatsApp','b-emp':'Emprende: WhatsApp'};
+const HASH = {'#asesoria':'Menú: asesoría','#talleres':'Menú: talleres','#emprende':'Menú: emprende','#kit':'Menú: kit'};
+document.addEventListener('click', e => {
+  const a = e.target.closest('a'); if (!a) return;
+  if (NOM[a.id]) return ev(NOM[a.id]);
+  const k = a.closest('.kit'); if (k) return ev('Kit: lo quiero', {kit: k.querySelector('h4').textContent});
+  if (a.closest('.links') && HASH[a.getAttribute('href')]) return ev(HASH[a.getAttribute('href')]);
+}, true);
+// secciones que llegan a ver
+const seen = new Set();
+const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting && !seen.has(x.target)) { seen.add(x.target); ev('Ve: ' + (x.target.id || 'final de la página')); } }), {threshold: .35});
+['kit','asesoria','talleres','emprende'].forEach(id => $(id) && io.observe($(id))); io.observe(document.querySelector('footer'));
+// asesoría: empieza / intenta enviar / envía
+const fallos = r => Object.keys(r).filter(k => !r[k]).map(k => k.replace('v-','')).join(', ');
+let aseIni = false;
+$('f-ase').addEventListener('input', () => { if (!aseIni) { aseIni = true; ev('Asesoría: empieza a rellenar'); } });
+$('b-ase').addEventListener('click', () => { const f = fallos(aval()); f ? ev('Asesoría: falta algún dato', {faltan: f}) : ev('Asesoría: enviada a WhatsApp', {formato: $('a-for').value}); }, true);
+// talleres: abre / empieza / envía / cierra sin enviar
+let regIni = false, regOk = false;
+$('tl').addEventListener('click', e => { if (e.target.closest('[data-w]')) { regIni = regOk = false; ev('Taller: abre inscripción'); } }, true);
+$('f-reg').addEventListener('input', () => { if (!regIni) { regIni = true; ev('Taller: empieza a rellenar'); } });
+$('r-send').addEventListener('click', () => { const r = val(); const f = Object.keys(r).filter(k => !r[k]).join(', '); if (f) ev('Taller: falta algún dato', {faltan: f}); else { regOk = true; ev('Taller: enviada a WhatsApp', {taller: cur ? cur.t : ''}); } }, true);
+const sinEnviar = () => { if ($('ov').classList.contains('on') && !regOk) ev('Taller: cierra sin enviar', {empezado: regIni ? 'sí' : 'no'}); };
+$('r-x').addEventListener('click', sinEnviar, true);
+$('ov').addEventListener('click', e => { if (e.target === $('ov')) sinEnviar(); }, true);
+document.addEventListener('keydown', e => { if (e.key === 'Escape') sinEnviar(); }, true);
+// ==================================
 }
 </script>
 </body>
