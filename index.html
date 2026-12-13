@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Esenciales en Gotas · Sara Rodríguez</title>
+<meta name="description" content="Aceites esenciales Young Living con Sara Rodríguez en Daganzo de Arriba, Corredor del Henares y Madrid. Kits de inicio, asesoría gratuita de 30 minutos y talleres.">
+<meta property="og:title" content="Esenciales en Gotas · Sara Rodríguez">
+<meta property="og:description" content="Kits de inicio Young Living, asesoría gratuita de 30 minutos y talleres en Daganzo, Corredor del Henares y Madrid.">
+<meta property="og:image" content="img/compartir.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1f3a2d">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="img/icono.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f3ee,#121c17);--card:light-dark(#ffffff,#1b2a22);--ink:light-dark(#1d2b24,#eef1ec);--soft:light-dark(#55665c,#a9b8ae);--deep:#1f3a2d;--lav:#b9a2ea;--lavd:#6d52b8;--gold:#e9b949;--line:light-dark(#e3ded5,#2c3d33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.08;margin:0}
+h2{font-size:clamp(28px,5vw,40px)}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 20px;border-radius:999px;font-weight:800;text-decoration:none;border:0;cursor:pointer;font:inherit;font-weight:800;text-align:center}
+.btn:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+html{scroll-padding-top:20px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--deep);color:#f3f0e8;padding:28px 0 40px;position:relative;overflow:hidden}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:28px;align-items:center}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.01em;margin-bottom:22px;color:var(--lav)}
+.hero h1{font-size:clamp(38px,7vw,58px)}
+.me{display:flex;align-items:center;gap:14px;margin-bottom:18px}.me b{display:block;font-size:18px}.me span{font-size:14px;color:#c9d4cc}
+.ph{flex:none;width:72px;height:72px;border-radius:50%;object-fit:cover;border:3px solid var(--gold)}
+.promo{display:none;background:var(--gold);color:var(--deep);text-align:center;padding:12px 16px;font-weight:800}
+.promo a{text-decoration:underline;margin-left:6px}
+.links .btn.promo-b{background:var(--gold);color:var(--deep)}
+.hero p.lead{font-size:18px;max-width:34ch;color:#d6dfd8;margin:14px 0 6px}
+.zone{font-size:15px;color:var(--gold);font-weight:600;margin:0 0 22px}
+.links{display:grid;gap:12px;max-width:440px}
+.links .btn{justify-content:space-between;background:#f3f0e8;color:var(--deep);transition:transform .15s}
+.links .btn:hover{transform:translateY(-2px)}
+.links .btn.main{background:var(--lav);color:#1d1440}
+.links .btn small{font-weight:600;opacity:.7}
+.links svg{width:22px;height:22px;flex:none}
+.social{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.social a{display:flex;align-items:center;gap:8px;padding:10px 16px;border:1px solid #ffffff40;border-radius:999px;text-decoration:none;font-weight:600;min-height:44px}
+.art img{width:100%;max-width:460px;height:auto;display:block;margin:0 auto;filter:drop-shadow(0 18px 40px #0006)}
+.tline{display:flex;align-items:center;justify-content:space-between;gap:12px}.tline .mini{display:none;flex:none;width:72px;height:72px}.me .ig{display:block;color:var(--lav);font-weight:800;font-size:15px;text-decoration:none;margin-top:2px}
+@media(max-width:760px){.hgrid{grid-template-columns:1fr}.art{display:none}.tline .mini{display:block;width:56px;height:56px}.hero h1{font-size:clamp(24px,7.4vw,30px)}.hero{padding-top:16px}}
+</style>
+<div class="promo" id="promo"></div>
+<header class="hero">
+ <div class="wrap hgrid">
+  <div>
+   <div class="me"><img class="ph" src="img/sara.jpg" alt="Sara Rodríguez" width="72" height="72"><div><b>Sara Rodríguez</b><span>Distribuidora de Young Living</span><a class="ig" id="l-ig2" href="#">@esenciales_en_gotas</a></div></div>
+   <div class="tline"><h1>Esenciales en Gotas</h1><img class="mini" src="img/logo.webp" alt="Logo de Esenciales en Gotas" width="72" height="72"></div>
+   <p class="lead">Aceites esenciales Young Living para cuidar tu casa, tu rutina y a los tuyos, con alguien cerca que te enseña a usarlos.</p>
+   <p class="zone">Daganzo de Arriba · Corredor del Henares · Madrid capital</p>
+   <nav class="links" aria-label="Enlaces principales">
+    <a class="btn promo-b" id="l-promo" href="#" hidden><span id="l-promo-t"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="btn main" id="l-kit" href="#kit"><span>Quiero mi kit de inicio</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="btn" href="#asesoria"><span>Asesoría gratuita <small>· 30 min</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></a>
+    <a class="btn" href="#talleres"><span>Próximos talleres</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></a>
+    <a class="btn" href="#emprende"><span>Emprende a tu ritmo</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21V9M12 9c0-4 3-6 7-6 0 4-3 6-7 6zM12 13c0-3-2.5-5-6-5 0 3.5 2.5 5 6 5z"/></svg></a>
+    <a class="btn" id="l-wa" href="#"><span>Escríbeme por WhatsApp</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7L4 20z"/></svg></a>
+   </nav>
+   <div class="social">
+    <a id="l-ig" href="#">Instagram</a>
+    <a id="l-tt" href="#">TikTok</a>
+   </div>
+  </div>
+  <div class="art"><img src="img/logo.webp" alt="Logo de Esenciales en Gotas: bienestar, aceites esenciales, comunidad" width="500" height="500"></div>
+ </div>
+</header>
+
+<style>
+section{padding:56px 0}
+.kicker{color:var(--lavd);font-weight:800;margin:0 0 8px}
+:root[data-theme=dark] .kicker{color:var(--lav)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .kicker{color:var(--lav)}}
+.intro{color:var(--soft);max-width:62ch;font-size:17px;margin:12px 0 28px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:18px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 12px;align-items:center}
+.step b{grid-row:span 2;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--deep);color:var(--gold);font-family:Marcellus,serif;font-size:17px}
+.step h3{font-size:18px}
+.step p{margin:0;color:var(--soft);font-size:14px;line-height:1.45}
+.kh{font-size:26px;margin-top:8px}
+.kits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:22px}
+@media(min-width:1000px){.kits{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.kit{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.kit img{width:100%;aspect-ratio:2.2/1;object-fit:contain;background:#fff;display:block;padding:6px 10px}
+.kit div{padding:10px 12px 12px;display:flex;flex-direction:column;gap:4px;flex:1}
+.kit h4{margin:0;font-family:Marcellus,serif;font-weight:400;font-size:18px}
+.kit p{margin:0;color:var(--soft);font-size:14px;line-height:1.4}
+.kit .tag{align-self:flex-start;font-size:12px;font-weight:800;background:var(--gold);color:var(--deep);padding:2px 10px;border-radius:999px}
+.kit .btn{margin-top:auto;min-height:44px;padding:8px 14px;background:var(--deep);color:#f3f0e8}
+@media(max-width:600px){.kits{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.kit img{padding:4px 6px}.kit div{padding:8px 10px 10px;gap:3px}.kit h4{font-size:16px}.kit p{font-size:12.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.kit .tag{font-size:11px;padding:1px 8px}.kit .btn{font-size:14px;padding:6px 10px}}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.btn.dark{background:var(--deep);color:#f3f0e8}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line)}
+@media(max-width:760px){.steps{grid-template-columns:1fr}.row .btn{flex:1 1 100%}}
+</style>
+<section id="kit">
+ <div class="wrap">
+  <p class="kicker">Kit de inicio</p>
+  <h2>Comienza con el kit y mi acompañamiento</h2>
+  <p class="intro">El kit de inicio es la forma más sencilla de empezar: un difusor y una selección de los aceites más usados, con precio de socio para tus siguientes pedidos. Comprando con mi enlace quedas en mi equipo y te acompaño desde el primer día.</p>
+  <div class="steps">
+   <div class="step"><b>1</b><h3>Elige tu kit</h3><p>Si dudas entre opciones, escríbeme y te ayudo a elegir según lo que buscas.</p></div>
+   <div class="step"><b>2</b><h3>Cómpralo con mi enlace</h3><p>Te llega a casa directamente desde Young Living, sin cuotas obligatorias.</p></div>
+   <div class="step"><b>3</b><h3>Te acompaño</h3><p>Sesión de bienvenida, grupo de WhatsApp y talleres para sacarle partido.</p></div>
+  </div>
+  <h3 class="kh">Elige tu kit</h3>
+  <p class="intro" style="margin-top:4px">Los kits Premium incluyen una colección de aceites esenciales, muestras y guía de uso; lo que cambia es el difusor. Pregúntame el precio actual y si hay alguna promoción.</p>
+  <div class="kits" id="kits"></div>
+  <div class="row">
+   <a class="btn ghost" id="b-kitq" href="#">Tengo dudas antes de comprar</a>
+  </div>
+ </div>
+</section>
+
+<style>
+#asesoria{background:var(--card);border-block:1px solid var(--line)}
+.agrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:36px;align-items:start}
+.perks{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}
+.perks li{display:flex;gap:12px;align-items:flex-start}
+.perks li::before{content:"";flex:none;width:12px;height:16px;margin-top:5px;background:var(--lavd);border-radius:50% 50% 50% 50%/60% 60% 40% 40%}
+form{background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:22px;display:grid;gap:14px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select{font:inherit;font-size:16px;min-height:48px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);width:100%}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{display:flex;align-items:center;gap:8px;font-weight:600;padding:8px 14px;border:1px solid var(--line);border-radius:999px;min-height:44px;cursor:pointer;background:var(--card)}
+.chips input{width:18px;min-height:0;height:18px;accent-color:var(--lavd)}
+.note{font-size:13px;color:var(--soft);margin:0}
+#b-ase{background:#25603f;color:#fff}
+@media(max-width:760px){.agrid,.two{grid-template-columns:1fr}}
+</style>
+<section id="asesoria">
+ <div class="wrap agrid">
+  <div>
+   <p class="kicker">Gratis · 30 minutos</p>
+   <h2>Asesoría personalizada sin compromiso</h2>
+   <p class="intro">Cuéntame qué te interesa y vemos juntas por dónde empezar. Presencial por la zona, por videollamada o por teléfono.</p>
+   <ul class="perks">
+    <li>Qué aceites encajan con tu día a día y cómo usarlos con seguridad</li>
+    <li>Qué kit tiene sentido para ti, o si de momento no lo necesitas</li>
+    <li>Ideas para casa, descanso, rutina y familia</li>
+   </ul>
+  </div>
+  <form id="f-ase" novalidate>
+   <div class="two">
+    <label id="v-nom">Nombre<input id="a-nom" autocomplete="given-name" required><span class="err">Escribe tu nombre</span></label>
+    <label id="v-ape">Apellidos<input id="a-ape" autocomplete="family-name" required><span class="err">Escribe tus apellidos</span></label>
+   </div>
+   <div class="two">
+    <label id="v-tel">Teléfono<input id="a-tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="600 000 000" required><span class="err">Escribe un teléfono válido</span></label>
+    <label id="v-mail">Email<input id="a-mail" type="email" inputmode="email" autocomplete="email" placeholder="tu@email.com" required><span class="err">Escribe un email válido</span></label>
+   </div>
+   <div>
+    <p style="margin:0 0 8px;font-weight:600;font-size:15px">Me interesa</p>
+    <div class="chips" id="a-int"></div>
+   </div>
+   <div class="two">
+    <label>Formato<select id="a-for"><option>Videollamada</option><option>Teléfono</option><option>Presencial (Daganzo y alrededores)</option><option>Presencial (Madrid capital)</option></select></label>
+    <label>Mejor momento<select id="a-cua"><option>Mañanas</option><option>Mediodía</option><option>Tardes</option><option>Fines de semana</option></select></label>
+   </div>
+   <label class="chk" id="v-ok"><input type="checkbox" id="a-ok"><span>He leído y acepto que Sara Rodríguez use mis datos para gestionar mi asesoría.<span class="err">Necesitamos tu consentimiento para reservar</span></span></label>
+   <label class="chk"><input type="checkbox" id="a-news"><span>Quiero que me avise de talleres y novedades (opcional).</span></label>
+   <a class="btn" id="b-ase" href="#">Reservar por WhatsApp</a>
+   <p class="legal">Se abrirá WhatsApp con tus datos ya escritos; solo tienes que enviar el mensaje. Responsable: Sara Rodríguez (Esenciales en Gotas). Tus datos solo se usan para lo que has marcado, no se ceden a terceros, y puedes pedir que los borre en cualquier momento escribiendo por WhatsApp.</p>
+  </form>
+ </div>
+</section>
+
+<style>
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px;margin-top:8px}
+.ws{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.ws .top{background:var(--deep);color:#f3f0e8;padding:16px 20px;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.ws .day{font-family:Marcellus,serif;font-size:30px;line-height:1}
+.ws .mo{color:var(--gold);font-weight:800;font-size:14px}
+.ws .bd{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.ws h3{font-size:22px}
+.ws p{margin:0;color:var(--soft)}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;font-weight:600}
+.ws .btn{margin-top:auto;background:var(--lav);color:#1d1440}
+.sample{font-size:13px;color:var(--soft);margin:-14px 0 20px}
+</style>
+<section id="talleres">
+ <div class="wrap">
+  <p class="kicker">Talleres</p>
+  <h2>Próximos talleres</h2>
+  <p class="intro">Grupos pequeños para aprender oliendo, probando y preguntando. Elige uno y reserva tu plaza.</p>
+  <div class="tgrid" id="tl"></div>
+ </div>
+</section>
+
+<style>
+#emprende{background:var(--card);border-block:1px solid var(--line)}
+.egrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:26px}
+.e{border-top:4px solid var(--lav);padding-top:14px}
+.e h3{font-size:21px;margin-bottom:6px}.e p{margin:0;color:var(--soft)}
+@media(max-width:760px){.egrid{grid-template-columns:1fr}}
+</style>
+<section id="emprende">
+ <div class="wrap">
+  <p class="kicker">Oportunidad de negocio</p>
+  <h2>Emprende a tu ritmo con Young Living</h2>
+  <p class="intro">Ser distribuidora es un proyecto propio: tú decides cuánto tiempo le dedicas y cómo lo trabajas. Lo que consigas depende de tu esfuerzo y constancia, y yo te acompaño en el camino.</p>
+  <div class="egrid">
+   <div class="e"><h3>A tu ritmo</h3><p>Compatible con tu trabajo, tu familia o tus estudios. Tú marcas los tiempos.</p></div>
+   <div class="e"><h3>Sin estar sola</h3><p>Formación, ideas para redes y talleres, y un equipo con el que compartir dudas.</p></div>
+   <div class="e"><h3>Empiezas usándolos</h3><p>Primero conoces los aceites en tu casa; después, si te apetece, los compartes.</p></div>
+  </div>
+  <div class="row"><a class="btn dark" id="b-emp" href="#">Quiero saber más</a></div>
+ </div>
+</section>
+
+<style>
+.zone-b{background:var(--deep);color:#f3f0e8}
+.zgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
+.zone-b p{color:#d6dfd8}
+.towns{display:flex;flex-wrap:wrap;gap:8px}
+.towns span{padding:8px 14px;border-radius:999px;background:#ffffff14;border:1px solid #ffffff2a;font-weight:600;font-size:15px}
+.towns span.home{background:var(--gold);color:var(--deep);border-color:var(--gold)}
+@media(max-width:760px){.zgrid{grid-template-columns:1fr}}
+</style>
+<section class="zone-b">
+ <div class="wrap zgrid">
+  <div>
+   <h2>Cerca de ti, en persona</h2>
+   <p>Soy Sara y vivo en Daganzo de Arriba y me muevo por los pueblos de alrededor y por Madrid capital para asesorías y talleres. Si tienes un grupo de amigas, una asociación o un local, también puedo organizar un taller allí.</p>
+  </div>
+  <div class="towns" id="towns"></div>
+ </div>
+</section>
+
+<style>
+.ov{position:fixed;inset:0;background:#0b1510b3;display:none;align-items:center;justify-content:center;padding:16px;z-index:50}
+.ov.on{display:flex}
+.md{background:var(--card);color:var(--ink);border-radius:22px;width:100%;max-width:520px;max-height:calc(100dvh - 32px);overflow:auto;box-shadow:0 30px 80px #0008}
+.md .hd{background:var(--deep);color:#f3f0e8;padding:18px 22px;display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.md .hd h3{font-size:24px}.md .hd p{margin:4px 0 0;color:var(--gold);font-weight:700;font-size:14px}
+.x{background:none;border:0;color:#f3f0e8;font-size:28px;line-height:1;cursor:pointer;min-width:44px;min-height:44px}
+.md form{border:0;border-radius:0;background:transparent;padding:20px 22px 22px}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px}
+.chk input{width:20px;height:20px;min-height:0;flex:none;margin-top:2px;accent-color:var(--lavd)}
+.err{color:#c0392b;font-size:13px;font-weight:600;display:none}
+.bad .err{display:block}.bad input{border-color:#c0392b}
+.legal{font-size:12px;color:var(--soft);margin:0}
+#r-send{background:#25603f;color:#fff}
+</style>
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="r-tit">
+ <div class="md">
+  <div class="hd"><div><h3 id="r-tit">Inscripción al taller</h3><p id="r-sub"></p></div><button class="x" id="r-x" type="button" aria-label="Cerrar">×</button></div>
+  <form id="f-reg" novalidate>
+   <div class="two">
+    <label id="w-nom">Nombre<input id="r-nom" autocomplete="given-name" required><span class="err">Escribe tu nombre</span></label>
+    <label id="w-ape">Apellidos<input id="r-ape" autocomplete="family-name" required><span class="err">Escribe tus apellidos</span></label>
+   </div>
+   <label id="w-tel">Teléfono<input id="r-tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="600 000 000" required><span class="err">Escribe un teléfono válido</span></label>
+   <label id="w-mail">Email<input id="r-mail" type="email" inputmode="email" autocomplete="email" placeholder="tu@email.com" required><span class="err">Escribe un email válido</span></label>
+   <label class="chk" id="w-ok"><input type="checkbox" id="r-ok"><span>He leído y acepto que Sara Rodríguez use mis datos para gestionar mi inscripción a este taller.<span class="err">Necesitamos tu consentimiento para inscribirte</span></span></label>
+   <label class="chk"><input type="checkbox" id="r-news"><span>Quiero que me avise de próximos talleres y novedades (opcional).</span></label>
+   <a class="btn" id="r-send" href="#">Enviar inscripción por WhatsApp</a>
+   <p class="legal">Se abrirá WhatsApp con tus datos ya escritos; solo tienes que enviar el mensaje. Responsable: Sara Rodríguez (Esenciales en Gotas). Tus datos solo se usan para lo que has marcado, no se ceden a terceros, y puedes pedir que los borre en cualquier momento escribiendo por WhatsApp.</p>
+  </form>
+ </div>
+</div>
+
+<style>
+footer{padding:32px 0 44px;font-size:13px;color:var(--soft)}
+footer p{margin:0 0 8px;max-width:80ch}
+footer .end{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:14px;font-weight:600}
+</style>
+<footer>
+ <div class="wrap">
+  <p>Esenciales en Gotas · Sara Rodríguez, distribuidora de Young Living. Esta página no es una web oficial de Young Living.</p>
+  <p>Los aceites esenciales no sustituyen el consejo ni el tratamiento médico. Úsalos siempre diluidos y siguiendo la etiqueta; en embarazo, lactancia, con niños pequeños, mascotas o si tomas medicación, consulta antes a tu profesional sanitario.</p>
+  <div class="end"><a href="#kit">Kit de inicio</a><a href="#asesoria">Asesoría gratuita</a><a href="#talleres">Talleres</a><a href="#emprende">Emprende</a></div>
+ </div>
+</footer>
+
+<script>
+{
+// ====== EDITA AQUÍ TUS DATOS ======
+const C = {
+  whatsapp: '34627964547',    // número con prefijo 34, sin + ni espacios
+  kit: '',                    // tu enlace de afiliada/referido de Young Living
+  instagram: 'https://www.instagram.com/esenciales_en_gotas/',
+  tiktok: 'https://www.tiktok.com/@esenciales_en_gotas',
+};
+// PROMO: pon activa:true, el texto y el enlace de la promo; se oculta sola después de la fecha "hasta"
+const P = {activa:false, titulo:'', texto:'', enlace:'', hasta:''};
+const T = [ // talleres: fecha (AAAA-MM-DD), hora, título, lugar, precio, descripción
+  {d:'2027-01-16',h:'',t:'Taller de aceites esenciales',l:'Lugar por confirmar',p:'',x:'Aprende a usar los aceites esenciales en tu día a día. Reserva ya tu plaza y te aviso en cuanto confirme lugar y hora.'}
+];
+// KITS: si un kit tiene enlace propio (por ejemplo en una promo), ponlo en "enlace"
+const K = [
+  {n:'Dewdrop',img:'kit-dewdrop.jpg',x:'Difusor en forma de gota, sencillo y bonito. El más elegido para empezar.',tag:'El más popular',enlace:'https://www.youngliving.com/apps/enrollment/social-links/29399c28-2d56-419b-aed9-619a45d16f35'},
+  {n:'Macaron',img:'kit-macaron.jpg',x:'Difusor redondo de gran capacidad, ideal para salones y espacios amplios.',tag:'',enlace:'https://www.youngliving.com/apps/enrollment/social-links/4308ec65-9a10-48ca-9f27-41c5bb2b2b36'},
+  {n:'Haven',img:'kit-haven.jpg',x:'Difusor de diseño minimalista y textura suave, perfecto para dormitorio o despacho.',tag:'',enlace:'https://www.youngliving.com/apps/enrollment/social-links/e570c72d-8347-496d-b75f-7f9201ebc317'},
+  {n:'Adobe Mist',img:'kit-adobe.jpg',x:'Difusor cerámico de líneas verticales que decora cualquier rincón.',tag:'',enlace:'https://www.youngliving.com/apps/enrollment/social-links/d57ef5fc-7947-48eb-9a4a-88a28490047e'},
+  {n:'Aria',img:'kit-aria.jpg',x:'Difusor de madera y cristal con luz y música relajante. El más especial.',tag:'Premium',enlace:'https://www.youngliving.com/apps/enrollment/social-links/3d679b9e-d628-4e06-9393-64a1215ae272'},
+  {n:'Infantil',img:'kit-infantil.jpg',x:'Difusor con forma de búho y mezclas KidScents pensadas para peques.',tag:'Para familias',enlace:'https://www.youngliving.com/apps/enrollment/social-links/8ecc9e19-d8c7-400d-a4be-1ccab4dcf081'}
+];
+const I = ['Descanso','Casa natural','Niños y familia','Cuidado de la piel','Kit de inicio','Emprender con Young Living'];
+const Z = ['Daganzo de Arriba','Ajalvir','Cobeña','Fresno de Torote','Camarma de Esteruelas','Algete','Alcalá de Henares','Torrejón de Ardoz','Paracuellos de Jarama','Madrid capital'];
+// ==================================
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const wa = m => C.whatsapp ? 'https://wa.me/' + C.whatsapp + '?text=' + encodeURIComponent(m) : '#asesoria';
+const ext = (el, url) => { if (!el) return; el.href = url; if (url.startsWith('http')) { el.target = '_blank'; el.rel = 'noopener'; } };
+
+ext($('l-wa'), wa('¡Hola! Te escribo desde tu web de Esenciales en Gotas 💧'));
+ext($('l-ig'), C.instagram); ext($('l-ig2'), C.instagram); ext($('l-tt'), C.tiktok);
+ext($('b-emp'), wa('¡Hola Sara! Me interesa saber más sobre ser distribuidora de Young Living a mi ritmo.'));
+ext($('b-kitq'), wa('¡Hola! Estoy pensando en el kit de inicio y tengo algunas dudas.'));
+
+$('kits').innerHTML = K.map(k => {
+  const u = k.enlace || C.kit || wa(`¡Hola Sara! Me interesa el kit de inicio con difusor ${k.n}. ¿Me cuentas precio y cómo comprarlo?`);
+  return `<article class="kit"><img src="img/${esc(k.img)}" alt="Kit de inicio con difusor ${esc(k.n)}" loading="lazy"><div>${k.tag ? `<span class="tag">${esc(k.tag)}</span>` : ''}<h4>${esc(k.n)}</h4><p>${esc(k.x)}</p><a class="btn" href="${esc(u)}" target="_blank" rel="noopener">Lo quiero</a></div></article>`;
+}).join('');
+$('a-int').innerHTML = I.map((x, i) => `<label><input type="checkbox" value="${esc(x)}" ${i ? '' : 'checked'}>${esc(x)}</label>`).join('');
+const av = id => $(id).value.trim();
+const okTel = t => t.replace(/[^\d+]/g,'').length >= 9;
+const okMail = m => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(m);
+const AM = {'v-nom':'a-nom','v-ape':'a-ape','v-tel':'a-tel','v-mail':'a-mail','v-ok':'a-ok'};
+const aval = () => ({'v-nom':av('a-nom').length > 1,'v-ape':av('a-ape').length > 1,'v-tel':okTel(av('a-tel')),'v-mail':okMail(av('a-mail')),'v-ok':$('a-ok').checked});
+const upd = () => {
+  const ints = [...document.querySelectorAll('#a-int input:checked')].map(x => x.value);
+  const m = `¡Hola Sara! Me gustaría reservar la asesoría gratuita de 30 minutos.\n\n` +
+    `• Nombre: ${av('a-nom')}\n• Apellidos: ${av('a-ape')}\n• Teléfono: ${av('a-tel')}\n• Email: ${av('a-mail')}\n` +
+    `• Me interesa: ${ints.join(', ') || 'lo vemos juntas'}\n• Formato: ${$('a-for').value}\n• Mejor momento: ${$('a-cua').value}\n` +
+    `• Acepto el uso de mis datos para gestionar la asesoría: Sí\n• Quiero avisos de talleres y novedades: ${$('a-news').checked ? 'Sí' : 'No'}`;
+  ext($('b-ase'), wa(m));
+};
+$('f-ase').addEventListener('input', () => { upd(); const r = aval(); for (const k in r) if (r[k]) $(k).classList.remove('bad'); });
+$('f-ase').addEventListener('change', upd);
+$('b-ase').addEventListener('click', e => {
+  const r = aval(); let first = null;
+  for (const k in r) { $(k).classList.toggle('bad', !r[k]); if (!r[k] && !first) first = k; }
+  if (first) { e.preventDefault(); $(AM[first]).focus(); return; }
+  upd(); if (!C.whatsapp) e.preventDefault();
+});
+$('f-ase').addEventListener('submit', e => e.preventDefault());
+upd();
+
+const MES = ['ENE','FEB','MAR','ABR','MAY','JUN','JUL','AGO','SEP','OCT','NOV','DIC'];
+const DIA = ['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
+const now = new Date(); now.setHours(0,0,0,0);
+const list = T.map(w => { const [y,m,d] = w.d.split('-').map(Number); return {...w, dt: new Date(y, m-1, d)}; })
+  .filter(w => w.dt >= now).sort((a,b) => a.dt - b.dt);
+$('tl').innerHTML = list.length ? list.map(w => {
+  return `<article class="ws"><div class="top"><span class="day">${w.dt.getDate()}</span><span class="mo">${MES[w.dt.getMonth()]} · ${esc(DIA[w.dt.getDay()])}${w.h ? ' · ' + esc(w.h) : ''}</span></div>
+  <div class="bd"><h3>${esc(w.t)}</h3><div class="meta"><span>${esc(w.l)}</span>${w.p ? '<span>' + esc(w.p) + '</span>' : ''}</div><p>${esc(w.x)}</p>
+  <button class="btn" type="button" data-w="${list.indexOf(w)}">Apuntarme</button></div></article>`;
+}).join('') : '<p>Pronto anunciaré nuevas fechas. Escríbeme y te aviso la primera.</p>';
+
+$('l-promo').hidden = false; $('l-promo-t').textContent = 'Promoción del mes';
+ext($('l-promo'), wa('¡Hola Sara! ¿Qué promoción hay este mes con Young Living?'));
+if (P.activa) {
+  const [y,m,d] = (P.hasta || '9999-12-31').split('-').map(Number);
+  if (new Date(y, m-1, d) >= now) {
+    $('promo').style.display = 'block';
+    $('promo').innerHTML = esc(P.texto || P.titulo) + (P.enlace ? `<a href="${esc(P.enlace)}" target="_blank" rel="noopener">Aprovecharla</a>` : '');
+    $('l-promo').hidden = false; $('l-promo-t').textContent = P.titulo || 'Promoción del mes';
+    ext($('l-promo'), P.enlace || wa('¡Hola! Me interesa la promoción de este mes.'));
+  }
+}
+let cur = null, last = null;
+const fecha = w => `${DIA[w.dt.getDay()]} ${w.dt.getDate()} de ${MES[w.dt.getMonth()].toLowerCase()}${w.h ? ' a las ' + w.h : ''}`;
+const F = {nom:'r-nom',ape:'r-ape',tel:'r-tel',mail:'r-mail'};
+const val = () => {
+  const v = k => $(F[k]).value.trim();
+  return {
+    nom: v('nom').length > 1, ape: v('ape').length > 1,
+    tel: v('tel').replace(/[^\d+]/g,'').length >= 9,
+    mail: /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v('mail')),
+    ok: $('r-ok').checked
+  };
+};
+const regMsg = () => {
+  const v = k => $(F[k]).value.trim();
+  return `¡Hola Sara! Quiero inscribirme al taller "${cur.t}" del ${fecha(cur)} (${cur.l}).\n\n` +
+    `• Nombre: ${v('nom')}\n• Apellidos: ${v('ape')}\n• Teléfono: ${v('tel')}\n• Email: ${v('mail')}\n` +
+    `• Acepto el uso de mis datos para gestionar la inscripción: Sí\n• Quiero avisos de próximos talleres: ${$('r-news').checked ? 'Sí' : 'No'}`;
+};
+const updReg = () => { if (cur) $('r-send').href = wa(regMsg()); if (C.whatsapp) { $('r-send').target = '_blank'; $('r-send').rel = 'noopener'; } };
+const marks = {nom:'w-nom',ape:'w-ape',tel:'w-tel',mail:'w-mail',ok:'w-ok'};
+$('f-reg').addEventListener('input', e => { updReg(); const r = val(); for (const k in marks) if (r[k]) $(marks[k]).classList.remove('bad'); });
+$('f-reg').addEventListener('change', updReg);
+$('f-reg').addEventListener('submit', e => e.preventDefault());
+$('r-send').addEventListener('click', e => {
+  const r = val(); let first = null;
+  for (const k in marks) { $(marks[k]).classList.toggle('bad', !r[k]); if (!r[k] && !first) first = k; }
+  if (first) { e.preventDefault(); (first === 'ok' ? $('r-ok') : $(F[first])).focus(); return; }
+  updReg();
+  if (!C.whatsapp) { e.preventDefault(); }
+  setTimeout(close, 400);
+});
+const open = w => {
+  cur = w; last = document.activeElement;
+  $('r-tit').textContent = w.t; $('r-sub').textContent = `${fecha(w)} · ${w.l}`;
+  for (const k in marks) $(marks[k]).classList.remove('bad');
+  updReg(); $('ov').classList.add('on'); document.body.style.overflow = 'hidden'; $('r-nom').focus();
+};
+const close = () => { $('ov').classList.remove('on'); document.body.style.overflow = ''; if (last) last.focus(); };
+$('tl').addEventListener('click', e => { const b = e.target.closest('[data-w]'); if (b) open(list[+b.dataset.w]); });
+$('r-x').addEventListener('click', close);
+$('ov').addEventListener('click', e => { if (e.target === $('ov')) close(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && $('ov').classList.contains('on')) close(); });
+
+$('towns').innerHTML = Z.map((t, i) => `<span class="${i ? '' : 'home'}">${esc(t)}</span>`).join('');
+}
+</script>
+</body>
+</html>
