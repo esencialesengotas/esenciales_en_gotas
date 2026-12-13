@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://esenciales-en-gotas.netlify.app/sitemap.xml
