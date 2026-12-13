@@ -299,7 +299,7 @@ const C = {
   tiktok: 'https://www.tiktok.com/@esenciales_en_gotas',
 };
 // PROMO: pon activa:true, el texto y el enlace de la promo; se oculta sola después de la fecha "hasta"
-const P = {activa:true, titulo:'Rebajas de fin de año', texto:'Rebajas de fin de año de Young Living · hasta el 18 de diciembre', enlace:'https://www.youngliving.com/vo/#/signup/new-start?sponsorid=41502957&enrollerid=41502957&isocountrycode=ES&culture=es-ES&type=member', hasta:'2026-12-18'};
+const P = {activa:false, titulo:'', texto:'', enlace:'', hasta:''};
 const T = [ // talleres: fecha (AAAA-MM-DD), hora, título, lugar, precio, descripción
   {d:'2027-01-16',h:'',t:'Taller de aceites esenciales',l:'Lugar por confirmar',p:'',x:'Aprende a usar los aceites esenciales en tu día a día. Reserva ya tu plaza y te aviso en cuanto confirme lugar y hora.'}
 ];
@@ -366,8 +366,6 @@ $('tl').innerHTML = list.length ? list.map(w => {
   <button class="btn" type="button" data-w="${list.indexOf(w)}">Apuntarme</button></div></article>`;
 }).join('') : '<p>Pronto anunciaré nuevas fechas. Escríbeme y te aviso la primera.</p>';
 
-$('l-promo').hidden = false; $('l-promo-t').textContent = 'Promoción del mes';
-ext($('l-promo'), wa('¡Hola Sara! ¿Qué promoción hay este mes con Young Living?'));
 if (P.activa) {
   const [y,m,d] = (P.hasta || '9999-12-31').split('-').map(Number);
   if (new Date(y, m-1, d) >= now) {
