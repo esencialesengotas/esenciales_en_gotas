@@ -6,4 +6,14 @@
   <image:image><image:loc>https://esenciales-en-gotas.netlify.app/img/compartir.jpg</image:loc></image:image>
   <image:image><image:loc>https://esenciales-en-gotas.netlify.app/img/sara.jpg</image:loc></image:image>
  </url>
+ <url>
+  <loc>https://esenciales-en-gotas.netlify.app/kits-de-inicio-young-living/</loc>
+  <lastmod>2026-12-13</lastmod>
+  <image:image><image:loc>https://esenciales-en-gotas.netlify.app/img/kit-dewdrop.jpg</image:loc></image:image>
+  <image:image><image:loc>https://esenciales-en-gotas.netlify.app/img/kit-aria.jpg</image:loc></image:image>
+ </url>
+ <url>
+  <loc>https://esenciales-en-gotas.netlify.app/guia-aceites-esenciales/</loc>
+  <lastmod>2026-12-13</lastmod>
+ </url>
 </urlset>

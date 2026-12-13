@@ -1,0 +1,51 @@
+:root{color-scheme:light dark;--bg:light-dark(#f6f3ee,#121c17);--card:light-dark(#ffffff,#1b2a22);--ink:light-dark(#1d2b24,#eef1ec);--soft:light-dark(#55665c,#a9b8ae);--deep:#1f3a2d;--lav:#b9a2ea;--lavd:light-dark(#6d52b8,#b9a2ea);--gold:#e9b949;--line:light-dark(#e3ded5,#2c3d33)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.12;margin:0}
+a{color:inherit}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+.top{background:var(--deep);color:#f3f0e8}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:12px;max-width:1100px}
+.top a.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Marcellus,serif;font-size:20px}
+.top a.brand img{border-radius:50%;background:#fff}
+.top nav{display:flex;gap:14px;font-size:14px;font-weight:700}
+.top nav a{text-decoration:none;color:#d6dfd8}
+.top nav a:hover{color:var(--gold)}
+.crumbs{font-size:14px;color:var(--soft);margin:22px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.crumbs li+li::before{content:"›";margin-right:6px}
+article{padding:18px 0 40px}
+article h1{font-size:clamp(32px,6vw,46px);margin:8px 0 14px}
+.lead{font-size:19px;color:var(--soft);margin:0 0 26px}
+article h2{font-size:clamp(25px,4.4vw,32px);margin:38px 0 12px}
+article h3{font-size:21px;margin:24px 0 8px}
+article p,article li{color:var(--ink)}
+article ul,article ol{padding-left:22px}
+article li{margin-bottom:6px}
+.note{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:12px;padding:14px 18px;margin:22px 0;font-size:16px}
+.cta{background:var(--deep);color:#f3f0e8;border-radius:20px;padding:24px;margin:36px 0 10px}
+.cta h2{margin:0 0 8px;color:#fff}
+.cta p{color:#d6dfd8;margin:0 0 16px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 22px;border-radius:999px;font-weight:800;text-decoration:none;background:var(--gold);color:var(--deep)}
+.btn.alt{background:transparent;color:#f3f0e8;border:2px solid #4b6b5a}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.kits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0}
+.kit{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.kit img{width:100%;height:auto;aspect-ratio:2.2/1;object-fit:contain;background:#fff;display:block;padding:6px 10px}
+.kit div{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.kit h3{margin:0;font-size:21px}
+.kit p{margin:0;color:var(--soft);font-size:15px;line-height:1.45}
+.kit .tag{align-self:flex-start;font-size:12px;font-weight:800;background:var(--gold);color:var(--deep);padding:2px 10px;border-radius:999px}
+.kit .btn{margin-top:auto;min-height:44px;padding:8px 14px;background:var(--deep);color:#f3f0e8}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:14px 0;background:var(--card);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:800}
+.more{display:grid;gap:10px;margin:14px 0}
+.more a{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-decoration:none;font-weight:700}
+.more a span{display:block;font-weight:400;color:var(--soft);font-size:15px}
+footer{padding:28px 0 40px;font-size:13px;color:var(--soft);border-top:1px solid var(--line)}
+footer .wrap{max-width:1100px}
+footer p{margin:0 0 8px;max-width:80ch}
+footer .end{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:12px;font-weight:700}
+@media (max-width:560px){.kits{grid-template-columns:1fr}.top nav{display:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

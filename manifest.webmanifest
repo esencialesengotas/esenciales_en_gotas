@@ -1,0 +1,11 @@
+{
+ "name": "Esenciales en Gotas",
+ "short_name": "Esenciales",
+ "description": "Aceites esenciales Young Living con Sara Rodríguez en Daganzo y Madrid",
+ "lang": "es-ES",
+ "start_url": "/",
+ "display": "standalone",
+ "background_color": "#f6f3ee",
+ "theme_color": "#1f3a2d",
+ "icons": [{"src": "/img/icono.png", "sizes": "180x180", "type": "image/png"}]
+}
