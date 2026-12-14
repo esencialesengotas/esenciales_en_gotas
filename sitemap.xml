@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
  <url>
-  <loc>https://esenciales-en-gotas.netlify.app/</loc>
+  <loc>https://esencialesengotasweb.netlify.app/</loc>
   <lastmod>2026-12-13</lastmod>
-  <image:image><image:loc>https://esenciales-en-gotas.netlify.app/img/compartir.jpg</image:loc></image:image>
-  <image:image><image:loc>https://esenciales-en-gotas.netlify.app/img/sara.jpg</image:loc></image:image>
+  <image:image><image:loc>https://esencialesengotasweb.netlify.app/img/compartir.jpg</image:loc></image:image>
+  <image:image><image:loc>https://esencialesengotasweb.netlify.app/img/sara.jpg</image:loc></image:image>
  </url>
  <url>
-  <loc>https://esenciales-en-gotas.netlify.app/kits-de-inicio-young-living/</loc>
+  <loc>https://esencialesengotasweb.netlify.app/kits-de-inicio-young-living/</loc>
   <lastmod>2026-12-13</lastmod>
-  <image:image><image:loc>https://esenciales-en-gotas.netlify.app/img/kit-dewdrop.jpg</image:loc></image:image>
-  <image:image><image:loc>https://esenciales-en-gotas.netlify.app/img/kit-aria.jpg</image:loc></image:image>
+  <image:image><image:loc>https://esencialesengotasweb.netlify.app/img/kit-dewdrop.jpg</image:loc></image:image>
+  <image:image><image:loc>https://esencialesengotasweb.netlify.app/img/kit-aria.jpg</image:loc></image:image>
  </url>
  <url>
-  <loc>https://esenciales-en-gotas.netlify.app/guia-aceites-esenciales/</loc>
+  <loc>https://esencialesengotasweb.netlify.app/guia-aceites-esenciales/</loc>
   <lastmod>2026-12-13</lastmod>
  </url>
 </urlset>
